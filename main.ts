@@ -1,3 +1,4 @@
+// Morning light finds the quiet pier before the gulls begin their clamour.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const formula = "Formula: [specific change at their company] — [peer result in numbers], worth a look?";
